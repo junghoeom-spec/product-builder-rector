@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>로또 번호 추첨기</title>
+  <link href='/style.css' rel='stylesheet'>
+</head>
+<body>
+  <div class="container">
+    <h1>🎱 로또 번호 추첨기</h1>
+
+    <div class="balls-container" id="ballsContainer">
+      <div class="ball placeholder">?</div>
+      <div class="ball placeholder">?</div>
+      <div class="ball placeholder">?</div>
+      <div class="ball placeholder">?</div>
+      <div class="ball placeholder">?</div>
+      <div class="ball placeholder">?</div>
+    </div>
+
+    <button id="drawBtn" onclick="drawLotto()">추첨하기</button>
+    <button id="resetBtn" onclick="resetLotto()" style="display:none;">다시 추첨</button>
+
+    <div class="history" id="history">
+      <h2>추첨 기록</h2>
+      <ul id="historyList"></ul>
+    </div>
+  </div>
+
+  <script defer type="text/javascript" src="/main.js"></script>
+</body>
+</html>
